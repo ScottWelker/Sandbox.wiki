@@ -1,5 +1,5 @@
 Welcome to the Sandbox wiki! Just a place for my GitHub R&D.
-![xxx](../images/programming.png)
+![xxx](images/programming.png)
 
 # Heading 1
 
