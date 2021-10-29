@@ -14,8 +14,8 @@ This seemed surprisingly troublesome, see [Embedding images inside a GitHub wiki
 
 - ![An Image](images/programming.png)
 
-## Sub Heading 1.1
+## Sub Heading (1.1)
 
-### Sub Heading 1.1.1
+### Sub Heading (1.1.1)
 
-# Heading 2
+# Heading (2.)
