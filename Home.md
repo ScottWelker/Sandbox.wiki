@@ -15,7 +15,7 @@ Unless you do something out of the ordinary to change it, the Wiki has no hierar
 - [Editing Wiki Content](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content).
 
 ## Add an image
-This seemed to be surprisingly troublesome. No doubt due to my reluctance to use long winded full-blown URLs that I've have to first figure out. Wiki needs to be quick and easy. Futzing with these URLs does not seem so. 
+This seemed to be surprisingly troublesome. No doubt due to my reluctance to use long winded full-blown URLs that I'd have to first figure out. Wiki needs to be quick and easy. Futzing with these URLs does not seem so. 
 
 - [Embedding images inside a GitHub wiki (gollum) repository?](https://stackoverflow.com/questions/10045517/embedding-images-inside-a-github-wiki-gollum-repository) gave me the ideas yielding the following, mostly-working, solution.
 
