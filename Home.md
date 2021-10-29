@@ -1,10 +1,10 @@
-Welcome to the Sandbox wiki! Just a place for my GitHub R&D.
-![An Image](images/programming.png)
+Welcome to the Sandbox wiki! Just a place for my GitHub R&D. I find this to be an odd beast. 
 
-# Heading 1
+# An Image (1.1)
+- ![An Image](images/programming.png)
 
-## Heading 1.1
+## Sub Heading 1.1
 
-### Heading 1.1.1
+### Sub Heading 1.1.1
 
 # Heading 2
