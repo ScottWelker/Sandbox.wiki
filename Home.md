@@ -1,6 +1,6 @@
 This **Sandbox** wiki is a place for me to play with GitHub Wiki. I find it to be an odd beast.
 
-Unless you do something out of the ordinary to change it, the Wiki has no hierarchy. It's just a flat pool of content (files) in an underlying git repository. That doesn't bother me. It's in keeping with [Wiki's Unified Design Principle](http://wiki.c2.com/?WikiDesignPrinciples)
+Unless you do something out of the ordinary to change it, the Wiki has no hierarchy. It's just a flat pool of content (files) in an underlying git repository. That doesn't bother me. It's in keeping with [Wiki's Unified Design Principle](http://wiki.c2.com/?WikiDesignPrinciples). 
 
 # An Image (1.)
 - ![An Image](images/programming.png)
