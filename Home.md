@@ -9,7 +9,7 @@ Unless you do something out of the ordinary to change it, the Wiki has no hierar
 1. [Wiki Design Principles](http://wiki.c2.com/?WikiDesignPrinciples).
 
 ## Notes
-1. Azure DevOps Wiki stores all images in a singular, top-level `.attachments` folder. I'll try to do the same.
+1. Azure DevOps Wiki stores all images in a singular, top-level `.attachments` folder. I'll try to do the same here.
 1. In GitHub Wiki the final pound sign (\#) preceding a heading or subheading must be followed by a space. I am not in the habit of doing this in Azure DevOps Wiki. That will have to be converted.
 
 # Editing Wiki Content
