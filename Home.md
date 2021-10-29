@@ -11,7 +11,7 @@ Unless you do something out of the ordinary to change it, the Wiki has no hierar
 ## Notes
 1. In GitHub Wiki the final pound sign (\#) preceding a heading or subheading must be followed by a space. I am not in the habit of doing this in Azure DevOps Wiki. That will have to be converted.
 
-## Editing Wiki Content
+# Editing Wiki Content
 - [Editing Wiki Content](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content).
 
 ## Add an image
