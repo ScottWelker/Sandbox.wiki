@@ -28,4 +28,4 @@ I had success as follows but it's apparently non-standard.
    - **WARNING** The image does not display within the page editor's `Preview` tab. Had to save the page and view it '_normally_' to see the image. 
       - Strangely, adding ` ![An Image](../images/programming.png)` instead has the reverse result, i.e. I was then able to preview the image but it did not render correctly in the saved page. 
 
-- ![An Image](images/programming.png)
+- ![An Image](.attachments/programming.png)
