@@ -1,4 +1,7 @@
 # Introduction
-[Creating a footer or sidebar for your wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki#creating-a-sidebar) seems too simplistic for all but a trivial Wiki. Same for the `Pages` widget that just lists everything. 
+[Creating a footer or sidebar for your wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis/creating-a-footer-or-sidebar-for-your-wiki#creating-a-sidebar) seems too simplistic for all but a trivial Wiki. Same for the `Pages` widget that just lists every page. 
 
-Using [this as my reference (ToC or Sidebar in GitHub Wiki)](https://stackoverflow.com/questions/9239588/toc-or-sidebar-in-github-wiki/25304429#25304429) I was optimistic about providing a useful, per subfolder sidebar. However that doesn't seem to work. Notice how, when you navigate to the [[Acme Corporation]] page, its custom sidebar is not respected and used (or at least not always).
+## Fail
+Using [this as my reference (ToC or Sidebar in GitHub Wiki)](https://stackoverflow.com/questions/9239588/toc-or-sidebar-in-github-wiki/25304429#25304429) I was optimistic about providing a useful, per subfolder sidebar. However that doesn't seem to work:
+1. Notice how, when you navigate to the [[Acme Corporation]] page, its custom sidebar is not respected and used (or at least not always).
+
