@@ -5,7 +5,19 @@ Using [this as my reference (ToC or Sidebar in GitHub Wiki)](https://stackoverfl
 1. Notice how, when you navigate to the [[Acme Corporation]] page, its custom sidebar is not respected and used (or at least not always).
 
 ## Test Setup
-- ![An Image](.attachments/InitialWikiSetup.png)- ![An Image](.attachments/InitialWikiSetup.png)
+- ![An Image](.attachments/InitialWikiSetup.png)
 
+### C:\SourceCode\Sandbox.wiki\_Sidebar.md
 
+```md
+- [[Home]]
+- [[Acme Corporation]]
+- [[Sidebar(s)]]
+- [[Add an image]]
+```
 
+### C:\SourceCode\Sandbox.wiki\Acme\_Sidebar.md
+```md
+# Contents
+- [[Home]]
+```
