@@ -4,11 +4,6 @@ This **Sandbox** Wiki is a place for me to play with GitHub Wiki. I find it to b
 
 Unless you do something out of the ordinary to change it, the Wiki has no hierarchy. It's just a flat pool of content (files) in an underlying git repository. That doesn't bother me. It's in keeping with [Wiki's Unified Design Principle](http://wiki.c2.com/?WikiDesignPrinciples).
 
-However, the flat `Pages` widget listing **EVERY page** does bother me. For all but a simple Wiki this seems problematic. [Supported MediaWiki formats]() ([Editing wiki content](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content)) offers little guidance. So, I setup the following to _play with_ my options, i.e. 
-   1. [[Sidebar(s)]]. Sadly I've been unable to make the work (reliably).
-
-- ![An Image](.attachments/InitialWikiSetup.png)
-
 ## Reference
 1. [About \[GitHub\] wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis).
 1. [Wiki Design Principles](http://wiki.c2.com/?WikiDesignPrinciples).
@@ -19,3 +14,9 @@ However, the flat `Pages` widget listing **EVERY page** does bother me. For all 
 
 # Editing Wiki Content
 - [Editing Wiki Content](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content).
+
+# Custom Navigation or Page Aggregation
+The flat `Pages` widget listing **EVERY page** does bother me. For all but a simple Wiki this seems problematic. [Supported MediaWiki formats](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content#supported-mediawiki-formats) ([Editing wiki content](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content)) offers too little guidance. 
+
+So, I have tried or am trying these experiments: 
+   1. [[Sidebar(s)]]. Sadly I've been unable to make the work (reliably).
