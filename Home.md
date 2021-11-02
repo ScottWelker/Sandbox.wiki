@@ -16,7 +16,7 @@ Unless you do something out of the ordinary to change it, the Wiki has no hierar
 - [Editing Wiki Content](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content).
 
 # Custom Navigation or Page Aggregation
-The flat `Pages` widget listing **EVERY page** does bother me. For all but a simple Wiki this seems problematic. [Supported MediaWiki formats](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content#supported-mediawiki-formats) ([Editing wiki content](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content)) offers too little guidance. 
+The flat `Pages` widget listing **EVERY page** bothers me. For all but a simple Wiki this seems problematic. [Supported MediaWiki formats](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content#supported-mediawiki-formats) ([Editing wiki content](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content)) offers too little guidance. 
 
 So, I have tried or am trying these experiments: 
    1. [[Sidebar(s)]]. Sadly I've been unable to make the work (reliably).
