@@ -20,3 +20,5 @@ The flat `Pages` widget listing **EVERY page** bothers me. For all but a simple 
 
 So, I have tried or am trying these experiments: 
    1. [[Sidebar(s)]]. Sadly I've been unable to make the work (reliably).
+   1. It appears I am relegated to using just the '_root level_' sidebar or the `Pages` aggregator (widget).
+      - I'll look into the singular, '_root level_' sidebar next. It may be minimally adequate for my immediate needs.
