@@ -1,2 +1,2 @@
-[[Home]]
-[[Acme Corporation]]
+- [[Home]]
+- [[Acme Corporation]]
