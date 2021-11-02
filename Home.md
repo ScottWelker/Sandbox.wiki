@@ -1,5 +1,3 @@
-:TOC:
-
 # Introduction
 This **Sandbox** wiki is a place for me to play with GitHub Wiki. I find it to be an odd beast. I've opted to limit my experimentation to markdown (`.md`) files. You may have different results using other supported file formats. 
   - :+1: My interest is in determining what is involved in migrating some pages from an **Azure DevOps Wiki**.
