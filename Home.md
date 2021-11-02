@@ -4,7 +4,7 @@ This **Sandbox** Wiki is a place for me to play with GitHub Wiki. I find it to b
 
 Unless you do something out of the ordinary to change it, the Wiki has no hierarchy. It's just a flat pool of content (files) in an underlying git repository. That doesn't bother me. It's in keeping with [Wiki's Unified Design Principle](http://wiki.c2.com/?WikiDesignPrinciples).
 
-However, the flat `Pages` widget listing **EVERY page** does bother me. For all but a simple Wiki this seems problematic. So, I setup the following to _play with_ my options, i.e. [[Sidebar(s)]]:
+However, the flat `Pages` widget listing **EVERY page** does bother me. For all but a simple Wiki this seems problematic. So, I setup the following to _play with_ my options, i.e. [[Sidebar(s)]]. Sadly I've been unable to make the work (reliably).
 
 - ![An Image](.attachments/InitialWikiSetup.png)
 
