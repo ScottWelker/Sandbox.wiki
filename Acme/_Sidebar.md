@@ -1,1 +1,2 @@
-Acme Sidebar
+- [[Home]]
+
