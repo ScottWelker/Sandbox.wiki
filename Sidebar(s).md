@@ -16,7 +16,6 @@ Using [this as my reference (ToC or Sidebar in GitHub Wiki)](https://stackoverfl
 - [[Home]]
 - [[Acme Corporation]]
 - [[Sidebar(s)]]
-- [[Add an image]]
 ```
 
 ### C:\SourceCode\Sandbox.wiki\Acme\_Sidebar.md
