@@ -10,6 +10,7 @@ Using [this as my reference (ToC or Sidebar in GitHub Wiki)](https://stackoverfl
 ### C:\SourceCode\Sandbox.wiki\_Sidebar.md
 
 ```md
+# Contents
 - [[Home]]
 - [[Acme Corporation]]
 - [[Sidebar(s)]]
